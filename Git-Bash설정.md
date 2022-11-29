@@ -1,7 +1,7 @@
 ## Git bash 설정
 
 ### 사용자 설정
-$ git config --global user.name "User name"
+$ git config --global user.name "User name" <br>
 $ git config --global user.email "email"
 
 ### 편집기 설정
