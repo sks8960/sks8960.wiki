@@ -1,4 +1,4 @@
-#Welcome to the sks8960 wiki!
+# Welcome to the sks8960 wiki!
 
 ### Tech Stack
 - 학교에서 배우고 사용한 기술 나열
